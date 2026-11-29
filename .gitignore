@@ -42,3 +42,7 @@ google-services.json
 
 # Kotlin files
 .kotlin/
+
+# Agents
+opencode.jsonc
+
