@@ -16,7 +16,11 @@ dependencies {
 
 android {
     namespace = "se.yverling.template"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "se.yverling.template"
